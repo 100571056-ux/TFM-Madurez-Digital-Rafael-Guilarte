@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydantic
+xgboost
+shap
+scikit-fuzzy
+scikit-learn
+pyyaml

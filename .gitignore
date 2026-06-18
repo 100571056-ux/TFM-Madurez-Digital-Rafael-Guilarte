@@ -1,0 +1,11 @@
+# Python
+backend/venv/
+backend/__pycache__/
+backend/.pytest_cache/
+
+# React / Node
+frontend/node_modules/
+frontend/dist/
+
+# Entornos
+.env

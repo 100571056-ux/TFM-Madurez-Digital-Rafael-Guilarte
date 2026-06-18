@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python train_model.py)",
+      "Bash(python3 train_model.py)",
+      "Bash(py train_model.py)",
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\Rafael Guilarte\" -Recurse -Filter \"python.exe\" -ErrorAction SilentlyContinue | Where-Object { $_.FullName -notmatch \"WindowsApps\" } | Select-Object FullName)",
+      "PowerShell(Get-ChildItem *)",
+      "PowerShell(conda run *)",
+      "PowerShell(docker exec inspiring_jackson *)",
+      "PowerShell(docker restart inspiring_jackson *)"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python train_model.py)",
+      "Bash(python3 train_model.py)",
+      "Bash(py train_model.py)",
+      "PowerShell($py = \"C:\\\\Users\\\\Rafael Guilarte\\\\.local\\\\bin\\\\python3.14.exe\"; cd \"C:\\\\Users\\\\Rafael Guilarte\\\\Documents\\\\App_Tesis\\\\backend\"; & $py train_model.py)",
+      "PowerShell(where.exe python 2>$null; where.exe conda 2>$null; where.exe pip 2>$null; $env:PATH -split \";\" | Where-Object { $_ -match \"python|conda|venv|env\" })",
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\Rafael Guilarte\" -Directory -ErrorAction SilentlyContinue | Where-Object { $_.Name -match \"venv|env|conda|miniconda|anaconda|python\" } | Select-Object FullName)",
+      "PowerShell(pip show *)",
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\Rafael Guilarte\\\\AppData\\\\Roaming\\\\Python\" -ErrorAction SilentlyContinue -Recurse -Filter \"python.exe\" | Select-Object -First 5 FullName; Get-ChildItem \"C:\\\\Users\\\\Rafael Guilarte\\\\AppData\\\\Local\\\\Packages\" -ErrorAction SilentlyContinue -Directory | Where-Object { $_.Name -match \"Python\" } | Select-Object Name)",
+      "PowerShell($uv = \"C:\\\\Users\\\\Rafael Guilarte\\\\.local\\\\bin\\\\uv.exe\"; & $uv pip show xgboost 2>&1 | Select-Object -First 5)",
+      "PowerShell($uv = \"C:\\\\Users\\\\Rafael Guilarte\\\\.local\\\\bin\\\\uv.exe\"; cd \"C:\\\\Users\\\\Rafael Guilarte\\\\Documents\\\\App_Tesis\\\\backend\"; & $uv run --with \"numpy xgboost shap\" python train_model.py 2>&1)",
+      "PowerShell($uv = \"C:\\\\Users\\\\Rafael Guilarte\\\\.local\\\\bin\\\\uv.exe\"; cd \"C:\\\\Users\\\\Rafael Guilarte\\\\Documents\\\\App_Tesis\\\\backend\"; & $uv run --with numpy --with xgboost --with shap python train_model.py 2>&1)",
+      "PowerShell(Start-Sleep -Seconds 5; Invoke-RestMethod -Uri \"http://localhost:8000/health\" -Method GET 2>&1)",
+      "PowerShell(cd \"C:\\\\Users\\\\Rafael Guilarte\\\\Documents\\\\App_Tesis\\\\frontend\"; $env:CI=\"true\"; npx vite build 2>&1 | Select-Object -First 50)",
+      "PowerShell(& \"C:\\\\Users\\\\Rafael Guilarte\\\\.local\\\\bin\\\\python3.14.exe\" -m pip show numpy xgboost 2>&1)",
+      "PowerShell(docker --version 2>&1)",
+      "PowerShell(docker run --rm -v \"C:\\\\Users\\\\Rafael Guilarte\\\\Documents\\\\App_Tesis\\\\backend:/app\" -w /app tfm-api:latest python train_model.py)",
+      "PowerShell(docker stop clever_kare 2>&1)",
+      "PowerShell(docker rm clever_kare 2>&1)",
+      "PowerShell(docker run -d -p 8000:8000 --name tfm-api tfm-api:latest 2>&1)",
+      "PowerShell(Invoke-RestMethod -Uri \"http://localhost:8000/health\" 2>&1)",
+      "PowerShell(Invoke-RestMethod -Uri \"http://localhost:8000/health\")"
+    ]
+  }
+}

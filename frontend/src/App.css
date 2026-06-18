@@ -1,0 +1,28 @@
+import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
+import { AssessmentProvider } from './context/AssessmentContext';
+
+// Placeholders de las 5 vistas justificadas en tu tesis
+const LoginView = () => <div className="p-8"><h1>Vista 1: Acceso al Sistema</h1></div>;
+const ProfileView = () => <div className="p-8"><h1>Vista 2: Perfil de la Organización</h1></div>;
+const QuestionnaireView = () => <div className="p-8"><h1>Vista 3: Evaluación de 45 Indicadores</h1></div>;
+const ProcessingView = () => <div className="p-8"><h1>Vista 4: Motor Difuso e Inferencia IA...</h1></div>;
+const ReportView = () => <div className="p-8"><h1>Vista 5: Reporte y Recomendaciones</h1></div>;
+
+function App() {
+  return (
+    <AssessmentProvider>
+      <BrowserRouter>
+        <Routes>
+          <Route path="/" element={<Navigate to="/login" replace />} />
+          <Route path="/login" element={<LoginView />} />
+          <Route path="/profile" element={<ProfileView />} />
+          <Route path="/assessment" element={<QuestionnaireView />} />
+          <Route path="/processing" element={<ProcessingView />} />
+          <Route path="/report" element={<ReportView />} />
+        </Routes>
+      </BrowserRouter>
+    </AssessmentProvider>
+  );
+}
+
+export default App;
